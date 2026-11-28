@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Local Blood Donor Directory</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <h1>Local Blood Donor Directory</h1>
+      <button id="menuBtn">Menu</button>
+    </div>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donors.html">Find Donors</a></li>
+        <li><a href="register.html">Become a Donor</a></li>
+        <li><a href="request.html">Blood Request</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Admin Panel</h2>
+    <p>The admin verifies newly registered donors and passes contact requests to donors.</p>
+
+    <h3>New donors (verification)</h3>
+    <table>
+      <tr><th>Name</th><th>Blood group</th><th>Area</th><th>Phone</th><th>Status</th></tr>
+      <tbody id="donorRows"></tbody>
+    </table>
+
+    <h3>Contact requests</h3>
+    <table>
+      <tr><th>Donor</th><th>Requested by</th><th>Their phone</th></tr>
+      <tbody id="contactRows"></tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>CSE326 Internet Programming Project | Team: Straw Hats | Section K4P26LA</p>
+    <p>Nikhil Kumar Gupta (12626118), Aryan Kumar Yadav (12626511), Saket Kumar Singh (12624211)</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

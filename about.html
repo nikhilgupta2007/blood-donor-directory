@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Local Blood Donor Directory</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <h1>Local Blood Donor Directory</h1>
+      <button id="menuBtn">Menu</button>
+    </div>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donors.html">Find Donors</a></li>
+        <li><a href="register.html">Become a Donor</a></li>
+        <li><a href="request.html">Blood Request</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>About this project</h2>
+    <p>This is our <strong>CSE326 Internet Programming</strong> project. It is a <em>local blood donor directory</em>
+       for hospitals and families who need blood urgently. Blood group is written like A<sup>+</sup>, and water is H<sub>2</sub>O (just to show sub and sup tags).
+       <mark>Donation can save lives.</mark></p>
+
+    <h3>Why donate blood?</h3>
+    <ul>
+      <li>One donation can help up to three patients.</li>
+      <li>Healthy adults can donate every 3 months.</li>
+      <li>Donation takes only about 10 to 15 minutes.</li>
+    </ul>
+
+    <h3>Before donating</h3>
+    <ol>
+      <li>Eat a proper meal and drink water.</li>
+      <li>Sleep well the night before.</li>
+      <li>Carry an ID card.</li>
+    </ol>
+
+    <h3>Useful links</h3>
+    <p><a href="https://www.who.int/campaigns/world-blood-donor-day" target="_blank">World Blood Donor Day (WHO)</a> |
+       <a href="index.html">Back to home</a></p>
+
+    <h3>Image and SVG</h3>
+    <img src="images/logo.svg" alt="Blood drop logo" width="50">
+    <svg width="120" height="60" aria-label="Heart shape drawn with SVG">
+      <circle cx="30" cy="30" r="25" fill="#c0392b"/>
+      <rect x="65" y="10" width="45" height="40" fill="#f5b7b1" stroke="#922b21" stroke-width="2"/>
+    </svg>
+
+    <h3>Blood group compatibility</h3>
+    <table>
+      <caption>Who can receive from whom</caption>
+      <tr><th>Blood group</th><th>Can receive from</th></tr>
+      <tr><td>A+</td><td>A+, A-, O+, O-</td></tr>
+      <tr><td>A-</td><td>A-, O-</td></tr>
+      <tr><td>B+</td><td>B+, B-, O+, O-</td></tr>
+      <tr><td>B-</td><td>B-, O-</td></tr>
+      <tr><td>AB+</td><td>All groups</td></tr>
+      <tr><td>AB-</td><td>A-, B-, AB-, O-</td></tr>
+      <tr><td>O+</td><td>O+, O-</td></tr>
+      <tr><td>O-</td><td>O-</td></tr>
+    </table>
+
+    
+    <h3>Map of Phagwara</h3>
+    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=75.74%2C31.20%2C75.80%2C31.25&amp;layer=mapnik"
+            width="500" height="300" title="Map of Phagwara"></iframe>
+  </main>
+
+  <footer>
+    <p>CSE326 Internet Programming Project | Team: Straw Hats | Section K4P26LA</p>
+    <p>Nikhil Kumar Gupta (12626118), Aryan Kumar Yadav (12626511), Saket Kumar Singh (12624211)</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Local Blood Donor Directory</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <h1>Local Blood Donor Directory</h1>
+      <button id="menuBtn">Menu</button>
+    </div>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donors.html">Find Donors</a></li>
+        <li><a href="register.html">Become a Donor</a></li>
+        <li><a href="request.html">Blood Request</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <img src="images/logo.svg" alt="Blood drop logo">
+      <h2>Find a blood donor near you</h2>
+      <p>This website helps patients and families find willing blood donors in their area.
+         Donors choose to share their details, and phone numbers stay hidden.</p>
+      <p><a href="donors.html">Find donors</a> or <a href="register.html">register as a donor</a></p>
+      <div class="stats">
+        <p><span id="totalDonors">0</span><br>Donors registered</p>
+        <p><span id="availableDonors">0</span><br>Available now</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Some donors</h2>
+      <div class="cards" id="featured"></div>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol>
+        <li>Donors register with blood group and area.</li>
+        <li>Patients search donors or post a blood request.</li>
+        <li>The site shows matching donors.</li>
+        <li>Contact goes through a request, so the donor's number is private.</li>
+      </ol>
+      <p><strong>Note:</strong> This is a college project. In an emergency call 108 or go to the nearest blood bank.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>CSE326 Internet Programming Project | Team: Straw Hats | Section K4P26LA</p>
+    <p>Nikhil Kumar Gupta (12626118), Aryan Kumar Yadav (12626511), Saket Kumar Singh (12624211)</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

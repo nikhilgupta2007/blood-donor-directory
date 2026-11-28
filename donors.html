@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Donors - Local Blood Donor Directory</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <h1>Local Blood Donor Directory</h1>
+      <button id="menuBtn">Menu</button>
+    </div>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donors.html">Find Donors</a></li>
+        <li><a href="register.html">Become a Donor</a></li>
+        <li><a href="request.html">Blood Request</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Find Donors</h2>
+    <div class="filters">
+      <div>
+        <label for="groupSelect">Blood group</label>
+        <select id="groupSelect" onchange="filterDonors()">
+          <option value="">All</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+        </select>
+      </div>
+      <div>
+        <label for="areaInput">Area</label>
+        <input type="text" id="areaInput" placeholder="e.g. Phagwara" oninput="filterDonors()">
+      </div>
+      <div>
+        <label><input type="checkbox" id="availOnly" onchange="filterDonors()"> Available only</label>
+      </div>
+    </div>
+
+    <div class="cards" id="donorList"></div>
+  </main>
+
+  <footer>
+    <p>CSE326 Internet Programming Project | Team: Straw Hats | Section K4P26LA</p>
+    <p>Nikhil Kumar Gupta (12626118), Aryan Kumar Yadav (12626511), Saket Kumar Singh (12624211)</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

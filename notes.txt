@@ -1,0 +1,16 @@
+VIVA NOTES (short)
+
+Q1. How is data stored?   Sample donors in an array (data.js). New data goes to localStorage as JSON text.
+Q2. Why JSON.stringify?   localStorage stores only strings, so we convert the array to a string and back with JSON.parse.
+Q3. How does matching work?  findMatches() in request.js uses filter() to keep donors with same blood group, same area, available and with consent.
+Q4. How is the donor's phone hidden?  makeCard() never prints the phone. "Request Contact" only saves the request.
+Q5. What is consent?  Donors must tick the checkbox. showDonors() skips donors whose consent is false.
+Q6. What is verification?  A true/false value. Sample donors have it set by us, new donors start as false (Pending).
+Q7. Where is regex used?  register.js, request.js and script.js for name and phone checks, e.g. /^[6-9][0-9]{9}$/.
+Q8. Where is a closure?  makeCounter() in request.js, the inner function remembers count.
+Q9. Where is a callback?  setTimeout in register.js; also the functions given to forEach and filter.
+Q10. Flexbox / Grid?  Flexbox for navbar and filters, Grid for donor cards, in style.css.
+Q11. Media queries?  Two in style.css: below 800px cards become 2 columns, below 550px 1 column and menu button appears.
+Q12. Arrow function?  In script.js, inside filter() for counting available donors.
+Q13. How does verification work?  Admin page (admin.html) shows new donors; clicking Verify sets verified = true in localStorage.
+Q14. How do you hide the phone but still connect people?  Contact requests are saved; the admin sees them and passes the message to the donor.
